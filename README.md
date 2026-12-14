@@ -18,7 +18,7 @@ programmes in energy and environmental economics, from May 2027.
 - [**Curtailment risk in Spain**](https://github.com/luca-cesarini/spain-curtailment-forecast):
   hourly forecasting of renewable curtailment risk from grid, weather and market data
   (ENTSO-E, ERA5, OMIE) with decision trees, KNN, random forests and XGBoost.
-  Course project, KAIST, 2025.
+  Course project, exchange semester at KAIST, 2025
 
 ## Tools
 
