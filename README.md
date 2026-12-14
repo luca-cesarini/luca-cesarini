@@ -26,4 +26,4 @@ Python · R · Stata · MATLAB
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/luca-cesarini-225b772b6)
+[LinkedIn](https://www.linkedin.com/in/luca-cesarini-225b772b6/)
